@@ -1,0 +1,29 @@
+{
+  "name": "ui-page-creator",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@types/sortablejs": "^1.15.8",
+    "@types/uuid": "^11.0.0",
+    "@vueuse/core": "^13.9.0",
+    "axios": "^1.12.2",
+    "sortablejs": "^1.15.6",
+    "uuid": "^13.0.0",
+    "vue": "^3.5.22",
+    "vue-draggable-plus": "^0.6.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.1",
+    "vite": "^7.1.7",
+    "vite-plugin-vue-devtools": "^8.0.2"
+  }
+}
